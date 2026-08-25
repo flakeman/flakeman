@@ -84,10 +84,6 @@ interests: [Generative AI, System Architecture, Distributed Systems, Web3]
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=flakeman&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
-<div align="center" style="margin-top: 15px;">
-  <img src="https://streak-stats.demolab.com/?user=flakeman&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
 ---
 
 <div align="center">
