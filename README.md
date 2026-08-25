@@ -8,7 +8,9 @@
   </a>
 </div>
 
-<br/>
+<div align="center" style="margin-top: 10px; margin-bottom: 20px;">
+  <img src="https://komarev.com/ghpvc/?username=flakeman&style=flat-square&color=38bdf8&label=Profile+Views" alt="Profile Views" />
+</div>
 
 ### 👨‍💻 About Me
 
@@ -78,12 +80,12 @@ interests: [Generative AI, System Architecture, Distributed Systems, Web3]
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=flakeman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" alt="Vladimir's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=flakeman&layout=compact&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=flakeman&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="Vladimir's GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=flakeman&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
 <div align="center" style="margin-top: 15px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=flakeman&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=flakeman&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
