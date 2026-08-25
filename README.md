@@ -1,16 +1,18 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=200&section=header&text=Hi,%20I'm%20Vladimir%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tech%20Entrepreneur%20%7C%20AI%20%26%20Systems%20Architect%20%7C%20Full-Stack%20Developer&descFontSize=18&descAlignY=62" width="100%"/>
+
+# 👋 Hi there, I'm Vladimir
+
+### 🚀 Tech Entrepreneur &bull; AI & Systems Architect &bull; Full-Stack Engineer
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Next-Gen+AI+Tools+%26+Agents;Architecting+Scalable+Cloud+Systems;Full-Stack+Engineering+%26+Automation;CEO+%40+Buketina.ru)](https://github.com/flakeman)
+
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=flakeman&style=flat-square&color=38bdf8&label=Profile+Views)](https://github.com/flakeman)
+
 </div>
 
-<div align="center">
-  <a href="https://github.com/flakeman">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Next-Gen+AI+Tools+%26+Agents;Architecting+Scalable+Cloud+Systems;Full-Stack+Engineering+%26+Automation;CEO+%40+Buketina.ru" alt="Typing SVG" />
-  </a>
-</div>
-
-<div align="center" style="margin-top: 10px; margin-bottom: 20px;">
-  <img src="https://komarev.com/ghpvc/?username=flakeman&style=flat-square&color=38bdf8&label=Profile+Views" alt="Profile Views" />
-</div>
+---
 
 ### 👨‍💻 About Me
 
@@ -84,8 +86,4 @@ interests: [Generative AI, System Architecture, Distributed Systems, Web3]
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=flakeman&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=100&section=footer" width="100%"/>
-</div>
+<br/>
