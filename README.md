@@ -20,3 +20,4 @@ Extensive experience leading and delivering complex **AI & R&D projects** from a
 | Publication | Domain | Repository | DOI |
 | :--- | :--- | :--- | :--- |
 | **Kerr Ergosphere Penrose Energy Extraction Limit** | Astrophysics / General Relativity | [`flakeman/kerr-penrose-limit`](https://github.com/flakeman/kerr-penrose-limit) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24954354.svg)](https://doi.org/10.5281/zenodo.24954354) |
+| **Bekenstein–Hawking Holographic Entropy Bound** | Astrophysics / Holography | [`flakeman/bekenstein-hawking-bound`](https://github.com/flakeman/bekenstein-hawking-bound) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24956335.svg)](https://doi.org/10.5281/zenodo.24956335) |
