@@ -1,89 +1,22 @@
-<div align="center">
+# Vladimir Kulanov
 
-# 👋 Hi there, I'm Vladimir
+**AI Project Management · R&D Leadership · Formal Verification (Lean 4)**
 
-### 🚀 Tech Entrepreneur &bull; AI & Systems Architect &bull; Full-Stack Engineer
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Next-Gen+AI+Tools+%26+Agents;Architecting+Scalable+Cloud+Systems;Full-Stack+Engineering+%26+Automation;CEO+%40+Buketina.ru)](https://github.com/flakeman)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=flakeman&style=flat-square&color=38bdf8&label=Profile+Views)](https://github.com/flakeman)
-
-</div>
+Extensive experience leading and delivering complex **AI & R&D projects** from architectural design and mathematical modeling to production systems. Currently focused on bridging AI-assisted reasoning with **machine-checked formal verification** in Lean 4, SMT/Z3, and systems engineering in Rust.
 
 ---
 
-### 👨‍💻 About Me
-
-```yaml
-name: Vladimir
-role: Tech Founder & Systems Architect
-focus:
-  - AI Agents & MCP (Model Context Protocol)
-  - Microservices & High-Load Backends
-  - Enterprise Systems & Business Automation
-interests: [Generative AI, System Architecture, Distributed Systems, Web3]
-```
-
-- 🚀 **CEO** at [Buketina.ru](https://buketina.ru) & Building tech solutions at **WorksAcc**
-- 🧠 Deeply invested in **AI-assisted engineering**, autonomous agents, and MCP integrations
-- 🛠️ Creator of structured **AI coding & security guidelines** for human-agent collaboration
-- 🌐 Focused on robust backend systems, clean architecture, and product growth
+### Core Competencies
+* **AI & R&D Project Management:** End-to-end delivery of AI products, multi-agent workflows, automated research pipelines, and cross-functional engineering teams.
+* **Formal Methods & Verification:** Lean 4 (`zero sorry` policy), SMT/Z3 constraint solving, type-level invariants, and reproducible scientific artifacts.
+* **Systems & Architecture:** Rust, Python, compiler & runtime design, high-reliability engineering.
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### Selected Formalizations & Publications
 
-<div align="left">
+* **Hub Repository:** [`flakeman/formal-math`](https://github.com/flakeman/formal-math) — Collection of machine-checked proofs in Lean 4.
 
-#### 🤖 AI & Agentic Frameworks
-![Model Context Protocol](https://img.shields.io/badge/MCP-Server%20%26%20Tools-412991?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LLM Tooling](https://img.shields.io/badge/LLM-Agentic%20Workflows-0052CC?style=for-the-badge&logo=google&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-#### 💻 Languages & Runtimes
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-#### 🗄️ Databases & Storage
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-#### ☁️ DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-</div>
-
----
-
-### 🌟 Featured Repositories
-
-| Repository | Description | Tech |
-| :--- | :--- | :--- |
-| 🛡️ [**ai-coding-rules-template**](https://github.com/flakeman/ai-coding-rules-template) | Universal AI coding rules & SDD framework for AI agents and dev teams | `Markdown` `AI SDD` `Guidelines` |
-| 🔒 [**ai-security-rules-template**](https://github.com/flakeman/ai-security-rules-template) | AI Security & InfoSec standards: secrets management, compliance, threat modeling | `Security` `InfoSec` `AI Dev` |
-| 🔌 [**fervent-hawking**](https://github.com/flakeman/fervent-hawking) | MCP server for 1C:Enterprise integrations with Codex, static config search & OData REST | `MCP` `TypeScript` `1C:Enterprise` |
-| 🎬 [**ClippedAI**](https://github.com/flakeman/ClippedAI) | AI video and media content generation pipeline | `Python` `AI` `Media` |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=flakeman&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="Vladimir's GitHub stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=flakeman&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
-</div>
-
-<br/>
+| Publication | Domain | Repository | DOI |
+| :--- | :--- | :--- | :--- |
+| **Kerr Ergosphere Penrose Energy Extraction Limit** | Astrophysics / General Relativity | [`flakeman/kerr-penrose-limit`](https://github.com/flakeman/kerr-penrose-limit) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24954354.svg)](https://doi.org/10.5281/zenodo.24954354) |
